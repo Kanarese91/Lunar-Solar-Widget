@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lunar &amp; Solar</string>
+    <string name="widget_label_horizontal">Lunar &amp; Solar — Horizontal (2×4)</string>
+    <string name="widget_label_vertical">Lunar &amp; Solar — Vertical (4×2)</string>
+    <string name="widget_desc_horizontal">Nothing OS minimal monochrome horizontal widget showing live Lunar phase, Panchanga Ayana, and Earth terminator for Bengaluru (IST).</string>
+    <string name="widget_desc_vertical">Nothing OS minimal monochrome stacked vertical widget showing live Lunar phase, Panchanga Ayana, and Earth terminator for Bengaluru (IST).</string>
+</resources>
